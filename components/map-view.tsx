@@ -123,6 +123,7 @@ export default function MapView({ destination, blocks, participantCount }: MapVi
       console.log("[MapView] initMap start");
       // Load Mapbox GL from CDN — avoids webpack worker bundling issues
       await loadMapboxCDN();
+      // eslint-disable-next-line @typescript-eslint/no-explicit-any
       console.log("[MapView] CDN loaded, window.mapboxgl:", !!(window as any).mapboxgl);
 
       // eslint-disable-next-line @typescript-eslint/no-explicit-any
